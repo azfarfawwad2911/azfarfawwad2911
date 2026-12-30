@@ -4,7 +4,7 @@ BE Mechanical Engineering student at NED University of Engineering and Technolog
 
 I am seeking a funded research Master's in aerospace engineering or a close field, starting in 2028.
 
-## Research preprints (not yet peer reviewed)
+## Research preprints
 
 - Gurney Flap Lift Increment and Boundary-Layer Scaling: RANS on a NACA 0012 and a Pre-registered Test on a NACA 4412. [doi:10.5281/zenodo.25782467](https://doi.org/10.5281/zenodo.25782467) · [code](https://github.com/azfarfawwad2911/Gurney-Flap-CFD)
 - Minimum-Mass Composite Tubular Spar for a Small UAV Wing: Effect of the Twist Limit, Material Scatter and Minimum Ply Thickness. [doi:10.5281/zenodo.25782309](https://doi.org/10.5281/zenodo.25782309) · [code](https://github.com/azfarfawwad2911/Composite-UAV-Wing-Spar)
