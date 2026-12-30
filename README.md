@@ -2,7 +2,7 @@
 
 BE Mechanical Engineering student at NED University of Engineering and Technology, Karachi (expected October 2027). I work on aerodynamics, composite structures and thermal storage using CFD and finite element analysis.
 
-I am seeking a funded research Master's in aerospace engineering or a close field, starting in 2028.
+I am seeking a funded research Master's in aerospace engineering or a close field, starting in autumn 2027 or in 2028.
 
 ## Research preprints
 
